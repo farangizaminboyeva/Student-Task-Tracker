@@ -24,3 +24,6 @@ def test_boolean_value():
 
 def test_string_value():
     assert valid_grade("90") == False
+
+def test_float_value():
+    assert valid_grade(90.5) is False
